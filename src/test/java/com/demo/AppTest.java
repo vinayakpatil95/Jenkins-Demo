@@ -10,4 +10,10 @@ class AppTest{
 		App app=new App();
 		assertEquals(10,app.add(5,5));
 	}
+
+	@Test
+	void testMultiplication(){
+		App app=new App();
+		assertEquals(50,app.multiply(5,10));
+	}
 }
